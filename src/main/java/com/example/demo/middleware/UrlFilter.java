@@ -16,7 +16,7 @@ import java.util.Set;
 @Component
 public class UrlFilter implements Filter {
 
-    private final Set<String> allowedIps = Set.of("127.0.0.1", "::1"); // IPv6 loopback
+    private final Set<String> allowedIps = Set.of("127.0.0.1", "0:0:0:0:0:0:0:1"); // IPv6 loopback
 
     @Override
     public void init(FilterConfig filterConfig) throws ServletException {}
